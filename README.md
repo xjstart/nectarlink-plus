@@ -6,6 +6,9 @@
 
 # NectarLink
 
+NectarLink Plus is independently maintained here, based on [thtbee/nectarlink](https://github.com/thtbee/nectarlink).
+Future versions will appear in [NectarLink Plus Releases](https://github.com/xjstart/nectarlink-plus/releases).
+
 **Your Android phone and your PC, working as one.**
 
 **[nectarlink.org](https://nectarlink.org)**
@@ -20,8 +23,8 @@ Feedback, bugs or ideas? DM me directly, or come hang out in the
 [Hive on Discord](https://nectarlink.org/discord).
 
 [![Website: nectarlink.org](https://img.shields.io/badge/website-nectarlink.org-F5A623)](https://nectarlink.org)
-[![Latest release](https://img.shields.io/github/v/release/xjstart/nectarlink?label=download)](https://github.com/xjstart/nectarlink/releases/latest)
-[![CI](https://github.com/thtbee/nectarlink/actions/workflows/ci.yml/badge.svg)](https://github.com/thtbee/nectarlink/actions/workflows/ci.yml)
+[![Download v0.1.8](https://img.shields.io/badge/download-v0.1.8-blue)](https://github.com/xjstart/nectarlink/releases/tag/v0.1.8)
+[![CI](https://github.com/xjstart/nectarlink-plus/actions/workflows/ci.yml/badge.svg)](https://github.com/xjstart/nectarlink-plus/actions/workflows/ci.yml)
 [![Apps: GPL-3.0-or-later](https://img.shields.io/badge/apps-GPL--3.0--or--later-blue)](LICENSE)
 [![Core: MPL-2.0](https://img.shields.io/badge/core-MPL--2.0-blue)](LICENSE)
 [![Discord](https://img.shields.io/badge/Discord-the%20Hive-5865F2?logo=discord&logoColor=white)](https://nectarlink.org/discord)
@@ -53,8 +56,8 @@ of new features I wanted that I think you'll enjoy having too.
 | **Linux (ARM64)** | [One command](#on-linux), or a [.deb](https://github.com/xjstart/nectarlink/releases/download/v0.1.8/nectarlink_0.1.8_arm64.deb), [.rpm](https://github.com/xjstart/nectarlink/releases/download/v0.1.8/nectarlink-0.1.8-1.aarch64.rpm), [AppImage](https://github.com/xjstart/nectarlink/releases/download/v0.1.8/Nectarlink-0.1.8-aarch64.AppImage) or [.tar.gz](https://github.com/xjstart/nectarlink/releases/download/v0.1.8/Nectarlink-0.1.8-linux-aarch64.tar.gz) | Ubuntu 24.04 or newer, Debian 13, Fedora 40 or newer, 64-bit ARM |
 | **Android** | [App (.apk)](https://github.com/xjstart/nectarlink/releases/download/v0.1.8/Nectarlink-0.1.8-android.apk) | Android 8.0 or newer |
 
-Download updates for this fork from [GitHub Releases](https://github.com/xjstart/nectarlink/releases).
-The APK uses this fork's signing key. Back up your data and uninstall an upstream or debug
+The downloads above and their checksums remain in the [v0.1.8 release](https://github.com/xjstart/nectarlink/releases/tag/v0.1.8).
+NectarLink Plus keeps the Android signing key used for v0.1.8. Back up your data and uninstall an upstream or debug
 APK before switching to this build.
 
 ### On Linux
@@ -63,7 +66,7 @@ One command installs NectarLink with everything it needs, and shows each
 step as it goes:
 
 ```bash
-curl -fsSL https://github.com/xjstart/nectarlink/releases/latest/download/install.sh | sh
+curl -fsSL https://github.com/xjstart/nectarlink/releases/download/v0.1.8/install.sh | sh
 ```
 
 It picks the package for your system (.deb with apt, .rpm with dnf or zypper,
@@ -350,8 +353,8 @@ Run the exports in the same Terminal tab as the build: a new tab forgets them, a
 ```sh
 export PATH="$HOME/Qt/6.12.1/macos/bin:$PATH"
 export QT_ROOT_DIR="$HOME/Qt/6.12.1/macos"
-git clone https://github.com/thtbee/nectarlink.git
-cd nectarlink
+git clone https://github.com/xjstart/nectarlink-plus.git
+cd nectarlink-plus
 cargo run -p nectarlink-desktop                # run it
 ./desktop/packaging/macos/build-dmg.sh         # dist/Nectarlink-<version>-macos-universal.dmg
 ```

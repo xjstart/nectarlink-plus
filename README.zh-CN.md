@@ -4,6 +4,9 @@
 
 # NectarLink
 
+NectarLink Plus 基于 [thtbee/nectarlink](https://github.com/thtbee/nectarlink) 在本仓库独立维护。
+后续版本将在 [NectarLink Plus 发布页](https://github.com/xjstart/nectarlink-plus/releases) 提供下载。
+
 **你的 Android 手机和电脑，合为一体。**
 
 **[nectarlink.org](https://nectarlink.org)**
@@ -13,8 +16,8 @@
 你好，我是 Bee。是的，一只蜜蜂做了个叫 NectarLink 的应用。我在 [𝕏 @thtbee_](https://x.com/thtbee_) 上公开做一些有趣的东西，欢迎来看看接下来有什么。想提反馈、报 bug 或出主意？可以直接私信我，或者来 [Discord 蜂巢（Hive）](https://discord.gg/nectarlink) 一起玩。
 
 [![Website: nectarlink.org](https://img.shields.io/badge/website-nectarlink.org-F5A623)](https://nectarlink.org)
-[![Latest release](https://img.shields.io/github/v/release/xjstart/nectarlink?label=download)](https://github.com/xjstart/nectarlink/releases/latest)
-[![CI](https://github.com/thtbee/nectarlink/actions/workflows/ci.yml/badge.svg)](https://github.com/thtbee/nectarlink/actions/workflows/ci.yml)
+[![下载 v0.1.8](https://img.shields.io/badge/download-v0.1.8-blue)](https://github.com/xjstart/nectarlink/releases/tag/v0.1.8)
+[![CI](https://github.com/xjstart/nectarlink-plus/actions/workflows/ci.yml/badge.svg)](https://github.com/xjstart/nectarlink-plus/actions/workflows/ci.yml)
 [![Apps: GPL-3.0-or-later](https://img.shields.io/badge/apps-GPL--3.0--or--later-blue)](LICENSE)
 [![Core: MPL-2.0](https://img.shields.io/badge/core-MPL--2.0-blue)](LICENSE)
 [![Discord](https://img.shields.io/badge/Discord-the%20Hive-5865F2?logo=discord&logoColor=white)](https://discord.gg/nectarlink)
@@ -43,7 +46,7 @@ NectarLink 源于我自己的烦恼。我一直同时开着 Phone Link 看通知
 | **Linux (ARM64)** | [一条命令](#on-linux)，或 [.deb](https://github.com/xjstart/nectarlink/releases/download/v0.1.8/nectarlink_0.1.8_arm64.deb)、[.rpm](https://github.com/xjstart/nectarlink/releases/download/v0.1.8/nectarlink-0.1.8-1.aarch64.rpm)、[AppImage](https://github.com/xjstart/nectarlink/releases/download/v0.1.8/Nectarlink-0.1.8-aarch64.AppImage) 或 [.tar.gz](https://github.com/xjstart/nectarlink/releases/download/v0.1.8/Nectarlink-0.1.8-linux-aarch64.tar.gz) | Ubuntu 24.04 或更新、Debian 13、Fedora 40 或更新，64 位 ARM |
 | **Android** | [应用 (.apk)](https://github.com/xjstart/nectarlink/releases/download/v0.1.8/Nectarlink-0.1.8-android.apk) | Android 8.0 或更新 |
 
-请从此 fork 的 [GitHub Releases](https://github.com/xjstart/nectarlink/releases) 下载更新。Android 安装包使用独立签名。从上游版或调试版切换时，请先备份数据并卸载旧版。
+上表的安装包和校验文件保留在原仓库的 [v0.1.8 发布页](https://github.com/xjstart/nectarlink/releases/tag/v0.1.8)。NectarLink Plus 沿用 v0.1.8 的 Android 签名。从上游版或调试版切换时，请先备份数据并卸载旧版。
 
 <a id="on-linux"></a>
 
@@ -52,7 +55,7 @@ NectarLink 源于我自己的烦恼。我一直同时开着 Phone Link 看通知
 一条命令即可装好 NectarLink 及全部依赖，每一步都会显示进展：
 
 ```bash
-curl -fsSL https://github.com/xjstart/nectarlink/releases/latest/download/install.sh | sh
+curl -fsSL https://github.com/xjstart/nectarlink/releases/download/v0.1.8/install.sh | sh
 ```
 
 它会为你的系统挑选合适的包（apt 用 .deb，dnf 或 zypper 用 .rpm，其它系统用 tarball），先对照该版本发布的 SHA-256 校验再连同依赖一起安装。接着它还会把手机配置为摄像头、配置为键鼠、只对本地网络放行防火墙。要全部卸载，在命令末尾用 `sh -s -- --uninstall` 代替 `sh` 即可。细节见 [Linux 安装指南](docs/guide/getting-started.md#on-linux)。
@@ -259,8 +262,8 @@ cd android && ./gradlew assembleGithubDebug                               # Andr
 ```sh
 export PATH="$HOME/Qt/6.12.1/macos/bin:$PATH"
 export QT_ROOT_DIR="$HOME/Qt/6.12.1/macos"
-git clone https://github.com/thtbee/nectarlink.git
-cd nectarlink
+git clone https://github.com/xjstart/nectarlink-plus.git
+cd nectarlink-plus
 cargo run -p nectarlink-desktop                # 运行它
 ./desktop/packaging/macos/build-dmg.sh         # dist/Nectarlink-<version>-macos-universal.dmg
 ```
